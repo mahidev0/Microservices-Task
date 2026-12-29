@@ -1,0 +1,16 @@
+Testing health endpoint on port 3000
+{"status":"User Service is healthy"}
+HTTP Status: 200
+--------------------------------
+Testing health endpoint on port 3001
+{"status":"Product Service is healthy"}
+HTTP Status: 200
+--------------------------------
+Testing health endpoint on port 3002
+{"status":"Order Service is healthy"}
+HTTP Status: 200
+--------------------------------
+Testing health endpoint on port 3003
+{"status":"Gateway Service is healthy"}
+HTTP Status: 200
+--------------------------------

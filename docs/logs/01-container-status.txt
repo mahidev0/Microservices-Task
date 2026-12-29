@@ -1,0 +1,5 @@
+NAME                                               IMAGE                                            COMMAND                  SERVICE           CREATED         STATUS         PORTS
+microservices-containerization-gateway-service-1   microservices-containerization-gateway-service   "docker-entrypoint.s…"   gateway-service   4 minutes ago   Up 4 minutes   0.0.0.0:3003->3003/tcp, [::]:3003->3003/tcp
+microservices-containerization-order-service-1     microservices-containerization-order-service     "docker-entrypoint.s…"   order-service     4 minutes ago   Up 4 minutes   0.0.0.0:3002->3002/tcp, [::]:3002->3002/tcp
+microservices-containerization-product-service-1   microservices-containerization-product-service   "docker-entrypoint.s…"   product-service   4 minutes ago   Up 4 minutes   0.0.0.0:3001->3001/tcp, [::]:3001->3001/tcp
+microservices-containerization-user-service-1      microservices-containerization-user-service      "docker-entrypoint.s…"   user-service      4 minutes ago   Up 4 minutes   0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp

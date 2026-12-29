@@ -1,0 +1,25 @@
+Docker Compose Build and Deployment Evidence
+Date: 2026-12-29
+Source: Selected lines transcribed from the original successful terminal output
+
+Command:
+$ docker compose up --build -d
+
+[+] Building 34.6s (37/37) FINISHED
+
+[+] up 9/9
+Image microservices-containerization-product-service         Built    35.0s
+Image microservices-containerization-order-service           Built    35.1s
+Image microservices-containerization-gateway-service         Built    35.0s
+Image microservices-containerization-user-service            Built    35.0s
+Network microservices-containerization_microservices-network Created   0.2s
+Container microservices-containerization-user-service-1      Started   1.4s
+Container microservices-containerization-order-service-1     Started   1.9s
+Container microservices-containerization-product-service-1   Started   1.0s
+Container microservices-containerization-gateway-service-1   Started   2.2s
+
+Result:
+- All four Docker images built successfully.
+- Shared Docker bridge network created.
+- All four containers started successfully.
+- No build failure observed.

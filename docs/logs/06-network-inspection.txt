@@ -1,0 +1,5 @@
+microservices-containerization-product-service-1 172.20.0.2/16
+microservices-containerization-order-service-1 172.20.0.4/16
+microservices-containerization-gateway-service-1 172.20.0.5/16
+microservices-containerization-user-service-1 172.20.0.3/16
+

@@ -1,0 +1,12 @@
+Testing Gateway API: /api/users
+[{"id":1,"name":"John Doe"},{"id":2,"name":"Jane Smith"}]
+HTTP Status: 200
+--------------------------------
+Testing Gateway API: /api/products
+[{"id":1,"name":"Laptop","price":999},{"id":2,"name":"Phone","price":699}]
+HTTP Status: 200
+--------------------------------
+Testing Gateway API: /api/orders
+[{"id":1,"userId":1,"productId":1,"timestamp":"2026-12-29T15:22:29.038Z"}]
+HTTP Status: 200
+--------------------------------

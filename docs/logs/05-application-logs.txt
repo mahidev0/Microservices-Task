@@ -1,0 +1,4 @@
+order-service-1    | Order service running on port 3002
+user-service-1     | User service running on port 3000
+product-service-1  | Product service running on port 3001
+gateway-service-1  | Gateway service running on port 3003

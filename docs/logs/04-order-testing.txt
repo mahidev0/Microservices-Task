@@ -1,0 +1,22 @@
+Order Creation and Retrieval Test
+Date: 2026-12-29
+Source: Original terminal output transcribed from completed tests
+
+TEST 1: Create Order via API Gateway
+
+$ curl -sS -X POST http://localhost:3003/api/orders \
+  -H "Content-Type: application/json" \
+  -d '{"userId":1,"productId":1}' \
+  -w '\nHTTP Status: %{http_code}\n'
+
+{"id":1,"userId":1,"productId":1,"timestamp":"2026-12-29T15:22:29.038Z"}
+HTTP Status: 200
+
+TEST 2: Retrieve Created Order
+
+$ curl -sS http://localhost:3003/api/orders -w '\nHTTP Status: %{http_code}\n'
+
+[{"id":1,"userId":1,"productId":1,"timestamp":"2026-12-29T15:22:29.038Z"}]
+HTTP Status: 200
+
+Result: Both tests passed successfully.
